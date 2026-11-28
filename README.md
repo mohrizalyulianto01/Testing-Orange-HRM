@@ -1,7 +1,6 @@
-# OrangeHRM QA Portfolio
+# Tesiting OrangeHRM 
 
-This repository contains both **manual testing** and **automation testing** projects for the [OrangeHRM Open Source Demo](https://opensource-demo.orangehrmlive.com/) web application. It is designed as part of a QA Engineer portfolio to showcase skills in test planning, execution, and automation using modern tools.
-
+This repository contains my **Manual Testing** and **Automation Testing** projects for the [OrangeHRM Open Source Demo](https://opensource-demo.orangehrmlive.com/) web application.
 ---
 
 ## 📁 Folder Structure
@@ -95,16 +94,5 @@ npx playwright show-report
 
 Sudah disetting agar `node_modules`, `test-results`, dan file auto-generated lainnya tidak di-commit ke repository.
 
----
 
-## 💡 Author
 
-**Yudhooooooo**  
-QA Engineer Enthusiast · Open to Collaborations  
-[GitHub](https://github.com/YTP27) | [LinkedIn](https://www.linkedin.com/in/yudho-tri-putranto-598ab6221/)
-
----
-
-## 🏁 Status
-
-Project ongoing — akan terus diperbarui dengan modul baru dan test tambahan.
